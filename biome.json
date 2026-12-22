@@ -1,8 +1,13 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.3/schema.json",
   "extends": ["@tanuden/biome-config/lib"],
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": false
+  },
   "files": {
-    "includes": ["!**/package-lock.json", "!**/*.svg", "!**/dist"]
+    "includes": ["!**/package-lock.json", "!**/*.svg", "!**/dist", "!**/node_modules"]
   },
   "linter": {
     "rules": {
