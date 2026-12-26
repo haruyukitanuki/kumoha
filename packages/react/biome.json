@@ -1,0 +1,26 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.3/schema.json",
+  "root": false,
+  "extends": ["../../biome.json", "@tanuden/biome-config/react"],
+  "files": {
+    "includes": ["!**/package-lock.json", "!**/*.svg", "!**/dist", "!**/node_modules"]
+  },
+  "linter": {
+    "rules": {
+      "correctness": {
+        "useImportExtensions": {
+          "level": "error",
+          "options": {
+            "extensionMappings": {
+              "ts": "js",
+              "tsx": "js"
+            }
+          }
+        }
+      },
+      "performance": {
+        "noBarrelFile": "off"
+      }
+    }
+  }
+}
